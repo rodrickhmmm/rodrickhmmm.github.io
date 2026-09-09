@@ -98,6 +98,40 @@ hr.rounded {
 
 }
 
+.websites-container{
+    margin-top: 70vh;
+    min-height: 100vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.website-card {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.website-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.websites-container a {
+    font-weight: 800;
+    background: linear-gradient(60deg, rgb(156, 107, 236) 0%, rgb(119, 70, 210) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+
 .container2{
     align-items: right;
     text-align: right;
